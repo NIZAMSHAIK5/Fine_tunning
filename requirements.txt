@@ -1,0 +1,7 @@
+tiktoken
+matplotlib
+wordcloud
+nltk
+pandas
+openai
+dotenv
